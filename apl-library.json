@@ -1,0 +1,20 @@
+{
+  "name": "setuptools_scm",
+  "package": "setuptools-scm",
+  "version": "1.0.0",
+  "title": "مكتبة setuptools_scm — مكتبة setuptools_scm للغة APL للغة APL",
+  "description": "مكتبة setuptools_scm للغة APL. كلمات عربية للغة APL تلف حزمة setuptools_scm.",
+  "entry": "setuptools_scm_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "setuptools-scm"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "setuptools_scm"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-setuptools_scm"
+}
